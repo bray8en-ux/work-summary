@@ -1,0 +1,159 @@
+===============================================
+  Work Summary 在线版 - 启动指南
+  Quick Start Guide
+===============================================
+
+【步骤一：安装依赖 / Install Dependencies】
+===============================================
+
+1. 打开命令行 / Open command line
+2. 进入服务器目录 / Enter server directory
+   cd "k:/AI/vscode/Personal Assistant/work/server"
+
+3. 安装依赖 / Install dependencies
+   npm install
+
+
+【步骤二：启动服务器 / Start Server】
+===============================================
+
+方式一：普通启动 / Normal start
+   npm start
+
+方式二：开发模式（自动重启） / Development mode
+   npm run dev
+
+启动成功后会显示：
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║        📋 Work Summary Server                              ║
+║                                                            ║
+║        Server running at: http://localhost:3000            ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+
+【步骤三：打开网页 / Open Web Page】
+===============================================
+
+双击打开文件 / Double-click to open:
+   k:/AI/vscode/Personal Assistant/work/dashboard-online.html
+
+或者在浏览器中打开 / Or open in browser:
+   file:///k:/AI/vscode/Personal Assistant/work/dashboard-online.html
+
+
+【步骤四：注册账号 / Register Account】
+===============================================
+
+1. 首次使用需要注册账号 / Register for first time
+2. 填写信息 / Fill in information:
+   - 用户名 / Username
+   - 邮箱 / Email
+   - 密码 (至少6位) / Password (at least 6 characters)
+
+3. 点击"注册"完成 / Click "Register" to complete
+
+
+【功能说明 / Features】
+===============================================
+
+📝 任务管理 / Task Management
+   - 添加任务 / Add task
+   - 完成任务 / Complete task
+   - 删除任务 / Delete task
+   - 搜索和筛选 / Search and filter
+
+📄 工作总结 / Work Summary
+   - 日结报告 / Daily summary
+   - 周结报告 / Weekly summary
+   - 月结报告 / Monthly summary
+   - 年结报告 / Yearly summary
+
+📊 数据统计 / Statistics
+   - 总任务数 / Total tasks
+   - 完成率 / Completion rate
+   - 实时更新 / Real-time updates
+
+
+【多设备同步 / Multi-Device Sync】
+===============================================
+
+方式一：同一网络 / Same Network
+----------------------------------------
+1. 确保设备在同一WiFi / Ensure devices on same WiFi
+2. 查看电脑IP地址 / Check computer IP address
+   - Windows: ipconfig
+   - Mac/Linux: ifconfig
+3. 在手机浏览器打开 / Open in mobile browser:
+   http://[电脑IP]:3000
+   例如: http://192.168.1.100:3000
+
+方式二：云部署 / Cloud Deployment
+----------------------------------------
+部署到云服务器 / Deploy to cloud server:
+- Render.com
+- Vercel.com
+- Railway.app
+
+部署后修改前端API地址 / Modify API address after deployment:
+   在 dashboard-online.html 中修改:
+   const API_BASE = 'https://your-server.com/api';
+
+
+【数据存储 / Data Storage】
+===============================================
+
+数据库位置 / Database location:
+   server/database/work.db
+
+定期备份数据库 / Backup database regularly:
+   复制 work.db 文件即可
+   Just copy the work.db file
+
+
+【常见问题 / FAQ】
+===============================================
+
+Q: 服务器启动失败？
+A: 检查是否已安装 Node.js 和 npm
+
+Q: 网页显示"服务器未连接"？
+A: 确保服务器已启动，运行在 http://localhost:3000
+
+Q: 如何修改端口？
+A: 编辑 server/.env 文件，修改 PORT=3000
+
+Q: 数据会丢失吗？
+A: 数据保存在 SQLite 数据库中，服务器关闭不丢失
+
+Q: 可以多人使用吗？
+A: 可以，每个人注册自己的账号即可
+
+
+【文件说明 / File Description】
+===============================================
+
+dashboard.html           纯本地版（无需服务器）
+dashboard-online.html    在线版（需要服务器）
+server/                  后端服务器目录
+├── server.js           服务器入口
+├── package.json        依赖配置
+├── .env                环境配置
+├── routes/             API路由
+├── middleware/         中间件
+└── database/           数据库
+
+
+【技术支持 / Support】
+===============================================
+
+如遇问题 / For issues:
+1. 检查服务器控制台日志 / Check server console logs
+2. 检查浏览器控制台 / Check browser console
+3. 确保防火墙允许端口3000 / Ensure firewall allows port 3000
+
+===============================================
+  版本 / Version: 1.0.0
+  更新日期 / Last Updated: 2025-03-18
+===============================================

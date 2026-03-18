@@ -1,0 +1,6 @@
+node_modules/
+database/work.db
+.DS_Store
+*.log
+.env.local
+server/database/work.db

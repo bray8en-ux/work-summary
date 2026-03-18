@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "summaries": [
+    {
+      "id": "daily_20250318",
+      "type": "daily",
+      "date": "2025-03-18",
+      "title": "Daily Work Summary",
+      "content": "# Daily Work Summary - 2025-03-18\n\n## ✅ 已完成任务\n- 代码审查 - 审查新功能的PR代码\n\n## ⏳ 待办任务\n- 完成项目文档编写 - 编写API接口文档和使用指南 (高优先级，3月20日到期)\n- 团队周会 - 讨论本周进度和下周计划 (中优先级，3月19日到期)\n\n## 📊 今日统计\n- 已完成: 1\n- 待办: 2\n- 完成率: 33%\n\n## 💡 备注\n- 项目文档编写需要在本周内完成\n- 明天上午10点有团队周会，请提前准备进度汇报",
+      "metrics": {
+        "tasks_completed": 1,
+        "tasks_pending": 2,
+        "completion_rate": 33.33
+      },
+      "tasks_completed_ids": ["task_20250318_003"],
+      "tasks_pending_ids": ["task_20250318_001", "task_20250318_002"],
+      "created_at": "2025-03-18T12:00:00Z"
+    }
+  ],
+  "metadata": {
+    "last_updated": "2025-03-18T12:00:00Z",
+    "total_summaries": 1
+  }
+}

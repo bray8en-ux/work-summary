@@ -1,0 +1,16 @@
+# Work Summary Skill - 更新日志
+
+## v1.0.0 - 2025-03-18
+初始版本发布
+
+功能：
+- 日结/周结/月结/年结工作总结
+- 任务管理：添加、完成、查看待办
+- 智能提醒：每日早晚、周五、月末自动提醒
+- 数据存储：JSON格式任务和总结记录
+- 7个Slash命令：/daily, /weekly, /monthly, /yearly, /remind, /add-task, /complete-task
+
+文件结构：
+- 插件目录：C:/Users/qyy/.claude/plugins/work-summary/
+- 数据目录：k:/AI/vscode/Personal Assistant/work/data/
+- 输出文件：k:/AI/vscode/Personal Assistant/work/Work Summary
