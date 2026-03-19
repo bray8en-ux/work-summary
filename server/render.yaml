@@ -4,8 +4,8 @@ services:
     name: work-summary-server
     runtime: node
     # 构建配置
-    buildCommand: npm install
-    startCommand: npm start
+    buildCommand: cd server && npm install
+    startCommand: cd server && npm start
     # 环境变量
     envVars:
       - key: NODE_ENV
